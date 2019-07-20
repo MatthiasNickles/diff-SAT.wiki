@@ -1,3 +1,2 @@
-Welcome to the DelSAT wiki!
+Welcome to the delSAT wiki!
 
-(tbw.)
